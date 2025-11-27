@@ -26,40 +26,7 @@ A React-based web application for designing and managing ceiling components in a
 - **Viewport Culling**: Only visible grid cells are rendered for optimal performance
 - **Canvas Rendering**: Uses HTML5 Canvas for efficient rendering of large grids
 - **Optimized for Large Grids**: Handles grids up to 1000×1000 efficiently
-- **Spatial Indexing**: Fast component lookup for drag operations
 
-## Getting Started
-
-### Prerequisites
-- Node.js (v14 or higher)
-- npm or yarn
-
-### Installation
-
-1. Navigate to the project directory:
-```bash
-cd consigli-take-home-test
-```
-
-2. Install dependencies:
-```bash
-npm install
-```
-
-3. Start the development server:
-```bash
-npm start
-```
-
-4. Open [http://localhost:3000](http://localhost:3000) in your browser
-
-### Building for Production
-
-```bash
-npm run build
-```
-
-This creates an optimized production build in the `build` folder.
 
 ## Usage
 
@@ -122,20 +89,6 @@ consigli-take-home-test/
 └── README.md
 ```
 
-## Technologies Used
-
-- **React 19**: UI library
-- **TypeScript**: Type-safe JavaScript
-- **Create React App**: Build tooling and development server
-- **HTML5 Canvas**: High-performance grid rendering
-- **CSS3**: Styling and layout
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
 
 ## Performance Notes
 
@@ -143,18 +96,6 @@ The application is optimized to handle large grids efficiently:
 - **100×100 grids**: Smooth performance with all features
 - **1000×1000 grids**: Optimized rendering with viewport culling
 - Only visible grid cells are rendered, ensuring consistent performance regardless of grid size
-
-## Future Enhancements
-
-Potential improvements for production use:
-- Save/load ceiling designs
-- Export to PDF or image
-- Undo/redo functionality
-- Component properties panel
-- Grid snapping options
-- Keyboard shortcuts
-- Multi-select and bulk operations
-- Component templates/presets
 
 ## License
 
