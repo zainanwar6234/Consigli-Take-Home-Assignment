@@ -1,0 +1,89 @@
+.component-list {
+  padding: 20px;
+  background-color: #fff;
+  border-right: 1px solid #ddd;
+  width: 300px;
+  overflow-y: auto;
+  box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1);
+}
+
+.component-list h3 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.empty-message {
+  color: #999;
+  font-style: italic;
+  text-align: center;
+  padding: 20px;
+}
+
+.component-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.component-group {
+  border: 1px solid #eee;
+  border-radius: 6px;
+  padding: 10px;
+}
+
+.group-header {
+  margin: 0 0 10px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #555;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.component-items {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.component-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+  background-color: #fff;
+}
+
+.component-item:hover {
+  background-color: #f5f5f5;
+  border-color: #2196f3;
+}
+
+.component-item.selected {
+  background-color: #e3f2fd;
+  border-color: #2196f3;
+}
+
+.component-info {
+  font-size: 12px;
+  color: #666;
+}
+
+.delete-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.2s;
+}
+
+.delete-button:hover {
+  background-color: #ffebee;
+}

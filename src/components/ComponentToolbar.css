@@ -1,0 +1,67 @@
+.component-toolbar {
+  padding: 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.component-toolbar h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.toolbar-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.toolbar-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  background-color: #fff;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-size: 14px;
+}
+
+.toolbar-button:hover {
+  border-color: #2196f3;
+  background-color: #f5f5f5;
+}
+
+.toolbar-button.active {
+  border-color: #2196f3;
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+
+.toolbar-button .icon {
+  font-size: 18px;
+}
+
+.toolbar-button .label {
+  font-weight: 500;
+}
+
+.clear-button {
+  margin-left: auto;
+}
+
+.invalid-grid-control {
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.toolbar-hint {
+  margin: 15px 0 0 0;
+  font-size: 12px;
+  color: #666;
+  font-style: italic;
+}

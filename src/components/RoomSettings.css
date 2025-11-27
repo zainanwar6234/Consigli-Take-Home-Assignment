@@ -1,0 +1,49 @@
+.room-settings {
+  padding: 20px;
+  background-color: #fff;
+  border-bottom: 1px solid #ddd;
+}
+
+.room-settings h3 {
+  margin: 0 0 15px 0;
+  font-size: 18px;
+  color: #333;
+}
+
+.dimension-inputs {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.dimension-input {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.dimension-input label {
+  font-size: 12px;
+  color: #666;
+  font-weight: 500;
+}
+
+.dimension-input input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  width: 120px;
+}
+
+.dimension-input input:focus {
+  outline: none;
+  border-color: #2196f3;
+}
+
+.room-info {
+  margin: 0;
+  font-size: 12px;
+  color: #666;
+  line-height: 1.6;
+}
